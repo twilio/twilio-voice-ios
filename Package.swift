@@ -18,13 +18,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "TwilioVoice",
-            url: "https://github.com/twilio/twilio-voice-ios/releases/download/7.0.0/TwilioVoice.xcframework.zip",
-            checksum: "b67257f1a88567f66aa586af3e66664975383a7355c3e8527c9600c2dab63ada"
+            url: "https://github.com/twilio/twilio-voice-ios/releases/download/7.1.0/TwilioVoice.xcframework.zip",
+            checksum: "aefed136b4db8a7a525f72b1ed4bda6e09b6fd637ad1c11d06020f15f0ba63bd"
         ),
         .binaryTarget(
             name: "TwilioVoice-static",
-            url: "https://github.com/twilio/twilio-voice-ios/releases/download/7.0.0/TwilioVoice-static.xcframework.zip",
-            checksum: "9c657aac1b6463b2d98549367c44b832b6fadb3de01d8880a9a0fde57d38d5cc"
+            url: "https://github.com/twilio/twilio-voice-ios/releases/download/7.1.0/TwilioVoice-static.xcframework.zip",
+            checksum: "6e8a4b88768525d4d7196589253671c7b9b291a75d4334483b6e3ce6cbf3c6cd"
         )
     ]
 )
