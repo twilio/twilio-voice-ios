@@ -1,6 +1,6 @@
 # Twilio Programmable Voice for iOS
 
-This repository contains releases for the Twilio Programmable Voice for iOS SDK. These releases can be installed using Swift Package Manager, CocoaPods or manually, as you prefer.
+This repository contains releases for the Twilio Programmable Voice for iOS SDK. These releases can be installed using Swift Package Manager or manually. Starting with 7.1.0, the SDK is no longer published to CocoaPods.
 
 ### Swift Package Manager
 
@@ -10,7 +10,10 @@ If you are using the static framework, add `SystemConfiguration.framework` to **
 
 ### CocoaPods
 
-It's easy to install the Voice framework if you manage your dependencies using [CocoaPods](http://cocoapods.org). Simply add the following to your `Podfile`:
+> [!IMPORTANT]
+> CocoaPods Trunk became read-only on December 2, 2026 and no longer accepts new releases. **7.1.0 and later are not available via CocoaPods.** Please migrate to [Swift Package Manager](#swift-package-manager) to receive new releases.
+
+7.0.0 and earlier remain available on CocoaPods. To keep using CocoaPods with the last published release, add the following to your `Podfile`:
 
 ~~~rb
 source 'https://github.com/cocoapods/specs'
@@ -18,7 +21,7 @@ source 'https://github.com/cocoapods/specs'
 target 'TARGET_NAME' do
   use_frameworks!
 
-  pod 'TwilioVoice', '~> 7.1'
+  pod 'TwilioVoice', '~> 7.0.0'
 end
 ~~~
 
@@ -27,7 +30,7 @@ Then run `pod install --verbose` to install the dependencies to your project.
 To integrate the static framework, use the `TwilioVoice-static` pod:
 
 ```rb
-  pod 'TwilioVoice-static', '~> 7.1'
+  pod 'TwilioVoice-static', '~> 7.0.0'
 ```
 
 ### Manual Integration
